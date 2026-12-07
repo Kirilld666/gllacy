@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gllacy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="header_top container">
+            <img src="images/svg/logo.svg" alt="логотип" class="header_img">
+            <nav>
+                <ul class="header_links">
+                    <li>
+                        <a href="catalog.html" class="nav-link">Каталог</a>
+                    </li>
+                    <li>
+                        <a href="" class="nav-link">Доставка и оплата</a>
+                    </li>
+                    <li>
+                        <a href="" class="nav-link">O компании</a>
+                    </li>
+                </ul>
+            </nav>
+            <ul class="header_buttons">
+                <li>
+                    <button class="header_button header_button_search" id="search_button"></button>
+                </li>
+                <li class="search_item">
+                    <div class="search" id="search">
+                        <form action="">
+                            <input type="text" placeholder="Крем-брюле" class="search_input input">
+                        </form>
+                    </div>
+                </li>
+                <li class="login_item" >
+                    <button class="header_button header_button_enter" id="login_batton">Вход</button>
+                    <div class="login_modal" id="login_card">
+                        <form>
+                            <input type="text" placeholder="email@example.com" class="input login_input login_input_top">
+                            <input type="password" placeholder="••••••••" class="input login_input">
+                            <div class="login_bottom">
+                                <button type="submit" class=" button button1" >Войти</button>
+                                <div class="meta">
+                                    <a href="" class="login_link">Забыли пароль?</a>
+                                    <a href="" class="login_link">Новая регистрация</a>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </li>
+                <li class="cart">
+                    <button class="header_button header_button_cart" id="button_cart">Корзина</button>
+                    <div class="cart_modal" id="cart_card"></div>
+                </li>
+            </ul>
+        </div>
+        <div class="header_bottom container">
+            <p class="hours">C 10 до 20 ежедневно</p>
+            <p class="header_phone">8 812 450-25-25</p>
+        </div>
+    </header>
+    <main>
+        <section class="promo container">
+            <div class="slide slide1" id="slide1">
+                <h3 class="promo_title">Крем-брюле и пломбир <br> с малиновым джемом </h3>
+                <button class="promo_button button">Давайте оба!</button>
+            </div>
+            <div class="slide slide2" id="slide2">
+                <h3 class="promo_title">Шоколадный пломбир <br>и лимонный сорбет</h3>
+                <button class="promo_button button" >Давайте оба!</button>
+            </div>
+            <div class="slide slide_active slide3" id="slide3">
+                <h3 class="promo_title">Пломбир с помадкой <br> и клубничный щербет</h3>
+                <button class="promo_button button" >Давайте оба!</button>
+            </div>
+            <ul class="toggle_list">
+                <li>
+                    <button class="toggle"  id="toggle1"></button>
+                </li>
+                <li>
+                    <button class="toggle" id="toggle2"></button>
+                </li>
+                <li>
+                    <button class="toggle toggle_active" id="toggle3"></button>
+                </li>
+            </
+18:13
+ul>
+        </section>
+        <section class="actions container">
+            <div class="action action_raspberry">
+                <h3 class="action_title">Малинка даром!</h3>
+                <p class="action_text">При покупке 2 кг любого фруктового мороженого, добавим в ваш заказ банку
+                    малинового варенья
+                    бесплатно. </p>
+                <div class="action_wrapper">
+                    <button class="action_button button">Хочу варенье!</button>
+                </div>
+            </div>
+            <div class="action action_chocko">
+                <h3 class="action_title">Шоколадки даром!</h3>
+                <p class="action_text">При покупке 2 кг пломбира, добавим в ваш заказ упаковку вкуснейшей шоколадной
+                    присыпки совершенно
+                    бесплатно. </p>
+                <div class="action_wrapper">
+                    <button class="action_button button">Хочу шоколадки!</button>
+                </div>
+            </div>
+        </section>
+        <section class="hits container">
+            <ul class="hit_list">
+                <li class="hits_item">
+                    <img src="images/ice1.png" alt="мороженое 1">
+                    <img class = "hit_img" src="images/svg/hit.svg" alt="хит продаж">
+                    <p class="hit_title">Сливочное с апельсиновым джемом и цитрусовой стружкой</p>
+                    <p class="hit_price">310₽<span class="kg">/кг</span></p>
+                </li>
+                <li class="hits_item">
+                    <img src="images/ice2.png" alt="мороженое 2">
+                    <img class = "hit_img" src="images/svg/hit.svg" alt="хит продаж">
+                    <p class="hit_title">Сливочно-кофейное с кусочками шоколада</p>
+                    <p class="hit_price">380₽<span class="kg">/кг</span></p>
+                </li>
+                <li class="hits_item">
+                    <img src="images/ice3.png" alt="мороженое 3">
+                    <img class = "hit_img"src="images/svg/hit.svg" alt="хит продаж">
+                    <p class="hit_title">Сливочно-клубничное с присыпкой из белого шоколада</p>
+                    <p class="hit_price">355₽<span class="kg">/кг</span></p>
+                </li>
+                <li class="hits_item">
+                    <img src="images/ice4.png" alt="мороженое 4">
+                    <img class = "hit_img"src="images/svg/hit.svg" alt="хит продаж">
+                    <p class="hit_title">Сливочное крем-брюле с карамельной подливкой</p>
+                    <p class="hit_price">415₽<span class="kg">/кг</span></p>
+                </li>
+            </ul>
+        </section>
+        <section class="about container">
+            <h2 class="about_title">Магазин Глэйси — это онлайн- и офлайн-магазин по продаже мороженого собственного
+                производства на развес
+            </h2>
+            <ul class="about_list">
+                <li class="about_item about_item-ice">
+                    Все наше мороженое изготавливается на собственном производстве, с использованием современного
+                    оборудования и проверенных временем технологий.
+                </li>
+                <li class="about_item about_item-cow">Закупка ингредиентов производится только у проверенных фермерских
+                    хозяйств и компаний, с которыми
+                    нас связывает долговременное сотрудничество</li>
+                <li class="about_item about_item-list">Для приготовления мороженого используются настоящие сливки и
+                    молоко высочайшего качества.
+                    Все дополнительные ингредиенты и добавки произведены из натурального, экологически чистого сырья.
+                </li>
+                <li class="about_item about_item-temp">Доставка нашего мороженого до заказчиков осуществляется в
+                    специальном термопаке, который не дает
+                    мороженому растаять в пути и позволяет сохранить превосходный вкус.</li>
+            </ul
+18:13
+>
+        </section>
+        <div class="section_wrapper container">
+            <section class="blog">
+                <h2 class="blog_title">Новое в нашем блоге</h2>
+                <a class="blog_link" href="">10 способов сервировки фруктовых щербетов к столу</a>
+            </section>
+            <section class="email">
+                <div class="email_wrapper">
+                    <p class="email_text">Подпишитесь на нашу сладкую рассылку и будете всегда в курсе всего самого
+                        вкусного, что у нас происходит.
+                        Обещаем не спамить и не слать всякой ненужной ерунды. Честно =) </p>
+                    <form action="" class="email_form">
+                        <input type="email" placeholder="email@example.com" class="email_input input">
+                        <button class="email_button button" type="submit">Отправить</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+
+        <section class="map">
+            <img src="images/map.png" alt="карта">
+            <img class="pin"src="images/svg/pin.svg" alt="пин">
+            <div class="contacts">
+                <p class="contacts_text">Адрес главного офиса <br> и офлайн-магазина: </p>
+                <p class="contacts_main-text">ул. Большая Конюшенная 19/8, Санкт-Петербург</p>
+                <p class="contacts_text">Для заказов по телефону:
+                <p class="contacts_main-text">8 812 450-25-25</p>
+                <p class="contacts_text">(с 10 до 20 ежедневно)</p>
+                <button class="contacts_button button" id="map_btn">Форма обратной связи</button>
+            </div>
+        </section>
+        <div class="card" id="contacts_card">
+            <form action="">
+                <p class="cart_text">Мы обезательно вам ответим!</p>
+                <input type="text" placeholder="Имя Фамилия" class="cart_input input">
+                <input type="email" placeholder="email@example.com" class="cart_input input">
+                <textarea placeholder="В свободной форме" class="cart_input_big input"></textarea>
+                <div class="cart_button_wrapper">
+                    <button class="cart_button button">Отправить</button>
+                </div>
+            </form>
+            <button class="card_button" id="close_card"></button>
+        </div>
+    </main>
+    <footer class="container footer">
+        <ul class="footer_socials">
+            <li>
+                <a href="">
+                    <img src="images/svg/twitter.svg" alt="ТВИТЕР">
+                </a>
+            </li>
+            <li>
+                <a href="">
+                    <img src="images/svg/instagram.svg" alt="инстаграм">
+                </a>
+            </li>
+            <li>
+                <a href="">
+                    <img src="images/svg/fb.svg" alt="фэис бук">
+                </a>
+            </li>
+            <li>
+                <a href="">
+                    <img src="images/svg/vk.svg" alt="вк">
+                </a>
+            </li>
+        </ul>
+        <ul class="footer_links">
+            <li>
+                <a href="" class="footer_link footer_link-main">Для поставщиков</a>
+            </li>
+            <li>
+                <a href="" class="footer_link">Наши документы</a>
+            </li>
+            <li>
+                <a href="" class="footer_link">О производстве</a>
+            </li>
+            <li>
+                <a href="" class="footer_link">Экологические стандарты</a>
+            </li>
+        </ul>
+        <div>
+            <img src="images/svg/logo-htmlacademy.svg" alt="" width="109">
+            <p>Сделано Кирилом Тимофеевым 2026</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
