@@ -141,12 +141,14 @@ ul {
     padding: 20px;
     box-sizing: border-box;
     right: 0;
-    bottom: -219px;
+    bottom: -250px;
     height: 215px;
     width: 280px;
     border-radius: 8px;
     width: 540px;
     height: 242px;
+    z-index: 1;
+    
 
 }
 
