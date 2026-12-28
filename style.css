@@ -176,7 +176,7 @@ ul {
 }
 .promo{
     position: relative;
-    z-index: -1;
+    z-index: 0;
 }
 
 .promo_title {
@@ -443,9 +443,10 @@ ul {
 
 .actions {
     display: flex;
+    position: relative;
     column-gap: 26px;
     margin-top: -30px;
-    pointer-events: none;
+    z-index: 1;
 
 
 
